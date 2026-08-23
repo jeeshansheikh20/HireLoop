@@ -54,7 +54,7 @@ class CustomZoomTool(ZoomTool):
             self._ZoomTool__access_token = token
 
 
-# Role requirements as a constant dictionary
+# Role requirements as a constant dictionary, we can custom role requirements whenever we want to
 ROLE_REQUIREMENTS: Dict[str, str] = {
     "ai_ml_engineer": """
         Required Skills:
